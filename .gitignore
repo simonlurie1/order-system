@@ -1,0 +1,12 @@
+.env
+*.pem
+*.key
+CLAUDE.local.md
+notes/
+bin/
+obj/
+node_modules/
+dist/
+TestResults/
+.vs/
+.idea/

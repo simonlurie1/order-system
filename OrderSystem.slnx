@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/services/">
+    <Project Path="services/auth-service/AuthService.csproj" />
+    <Project Path="services/delivery-service/DeliveryService.csproj" />
+    <Project Path="services/inventory-service/InventoryService.csproj" />
+    <Project Path="services/notifications-service/NotificationsService.csproj" />
+    <Project Path="services/orders-service/OrdersService.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="shared/BuildingBlocks/BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AuthService.Tests/AuthService.Tests.csproj" />
+    <Project Path="tests/BuildingBlocks.Tests/BuildingBlocks.Tests.csproj" />
+    <Project Path="tests/DeliveryService.Tests/DeliveryService.Tests.csproj" />
+    <Project Path="tests/InventoryService.Tests/InventoryService.Tests.csproj" />
+    <Project Path="tests/NotificationsService.Tests/NotificationsService.Tests.csproj" />
+    <Project Path="tests/OrdersService.Tests/OrdersService.Tests.csproj" />
+    <Project Path="tests/TestSupport/TestSupport.csproj" />
+  </Folder>
+</Solution>

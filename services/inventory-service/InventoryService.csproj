@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <!-- Used only by the "dotnet ef" command, to create migrations. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" PrivateAssets="all" />
+    <ProjectReference Include="../../shared/BuildingBlocks/BuildingBlocks.csproj" />
+  </ItemGroup>
+</Project>
